@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: notes-app
+spec:
+  type: ClusterIP
+  selector:
+    app: notes-app
+  ports:
+    - port: 8000
+      targetPort: 8000
